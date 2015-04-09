@@ -6,6 +6,7 @@ TODO
 ====
 
 * Hanqi fix regression
+* Threshold picking
 * Driving parameters after fix angle
 * Detect hills
 * Filtering of driving value
