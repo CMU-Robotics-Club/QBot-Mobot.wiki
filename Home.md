@@ -5,9 +5,9 @@ Getting started with open cv http://docs.opencv.org/doc/tutorials/introduction/a
 TODO
 ====
 
-* Hanqi fix regression
+* (DONE) Hanqi fix regression
 * Threshold picking
-* Driving parameters after fix angle
+* (SPENCER) Driving parameters after fix angle
 * Detect hills
 * Filtering of driving value
 * Add PID
