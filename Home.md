@@ -6,8 +6,9 @@ TODO
 ====
 
 * (DONE) Hanqi fix regression
-* Threshold picking
+* (ALMOST DONE) Hanqi Threshold picking
 * (SPENCER) Driving parameters after fix angle
 * Detect hills
 * Filtering of driving value
 * Add PID
+* Maybe hough line detection?
