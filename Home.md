@@ -5,10 +5,8 @@ Getting started with open cv http://docs.opencv.org/doc/tutorials/introduction/a
 TODO
 ====
 
-* (DONE) Hanqi fix regression
-* (ALMOST DONE) Hanqi Threshold picking
-* (SPENCER) Driving parameters after fix angle
-* Detect hills
-* Filtering of driving value
-* Add PID
-* Maybe hough line detection?
+Need to enter the turns after the second hills
+Dot (Gates) problem (Slower and threshold? Two-line and variance)
+[Detecting turn direction and add Turn direction to the UI]
+Fish tailing at high speed
+
