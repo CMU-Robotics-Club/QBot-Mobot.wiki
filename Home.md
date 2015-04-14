@@ -7,6 +7,6 @@ TODO
 
 * (DONE) Need to enter the turns after the second hills 
 * Dot (Gates) problem (Slower and threshold? Two-line and variance)
-** [Detecting turn direction and add Turn direction to the UI]
++ [Detecting turn direction and add Turn direction to the UI]
 * Fish tailing at high speed
 
