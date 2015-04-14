@@ -5,8 +5,8 @@ Getting started with open cv http://docs.opencv.org/doc/tutorials/introduction/a
 TODO
 ====
 
-Need to enter the turns after the second hills
-Dot (Gates) problem (Slower and threshold? Two-line and variance)
-[Detecting turn direction and add Turn direction to the UI]
-Fish tailing at high speed
+* (DONE) Need to enter the turns after the second hills 
+* Dot (Gates) problem (Slower and threshold? Two-line and variance)
+** [Detecting turn direction and add Turn direction to the UI]
+* Fish tailing at high speed
 
